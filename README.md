@@ -5,7 +5,7 @@ Guidewire DEVTrails 2026 | Phase 1 Submission
 Protecting the people who deliver India's groceries — one week at a time.
 
 
-📌 Table of Contents
+ Table of Contents
 
 Problem Context & Persona
 Core Strategy & Solution Overview
