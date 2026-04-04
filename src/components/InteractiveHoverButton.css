@@ -1,0 +1,63 @@
+.interactive-hover-btn {
+  position: relative;
+  width: auto;
+  cursor: pointer;
+  overflow: hidden;
+  border-radius: 9999px;
+  border: 1px solid #EEEEEE;
+  background-color: transparent;
+  padding: 0.5rem 1.5rem;
+  text-align: center;
+  font-weight: 600;
+  transition: all 0.3s;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 40px;
+}
+
+.btn-content {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all 0.3s;
+}
+
+.btn-dot {
+  height: 0.5rem;
+  width: 0.5rem;
+  border-radius: 50%;
+  background-color: #E8180A;
+  transition: all 0.3s;
+}
+
+.interactive-hover-btn:hover .btn-dot {
+  transform: scale(80);
+}
+
+.interactive-hover-btn:hover .btn-text {
+  transform: translateX(3rem);
+  opacity: 0;
+}
+
+.btn-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  color: white;
+  transform: translateX(3rem);
+  opacity: 0;
+  transition: all 0.3s;
+  z-index: 10;
+}
+
+.interactive-hover-btn:hover .btn-overlay {
+  transform: translateX(0);
+  opacity: 1;
+}

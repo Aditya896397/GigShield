@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@900&family=Barlow:wght@300;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Barlow", ui-sans-serif, system-ui, sans-serif;
+  --font-condensed: "Barlow Condensed", sans-serif;
+  --animate-marquee: marquee var(--duration) infinite linear;
+  --animate-marquee-vertical: marquee-vertical var(--duration) linear infinite;
+}
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(calc(-100% - var(--gap, 0px))); }
+}
+
+/* Landing ticker: two identical strips — translate -50% = seamless loop */
+@keyframes marquee-strip {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@keyframes marquee-vertical {
+  from { transform: translateY(0); }
+  to { transform: translateY(calc(-100% - var(--gap))); }
+}
+
+@keyframes marquee-old {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+@layer base {
+  body {
+    @apply bg-[#080808] text-white antialiased overflow-x-hidden;
+  }
+}
+
+/* Light-panel forms (Register): inputs must not inherit body text-white */
+.gs-register-light input:not([type="checkbox"]),
+.gs-register-light select {
+  color: #080808;
+}
+.gs-register-light option {
+  color: #080808;
+  background: #fff;
+}
+.gs-register-light input::placeholder {
+  color: #6b7280;
+  opacity: 1;
+}
+.gs-register-light input:-webkit-autofill,
+.gs-register-light input:-webkit-autofill:hover,
+.gs-register-light input:-webkit-autofill:focus {
+  -webkit-text-fill-color: #080808;
+}
